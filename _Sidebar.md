@@ -3,6 +3,8 @@
 - [[Features]]
 - [[PID-BO-Controller]]
 - [[Installation]]
+- [[Publications]]
+
 
 **Theoretical Background**
 
