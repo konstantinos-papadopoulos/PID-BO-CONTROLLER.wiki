@@ -13,7 +13,7 @@
 - [[Type II control loops]]
 - [[Type III control loops]]
 - [[Sampled data systems]]
-- [[Why automatic tuning?]]
+- [[Why automatic tuning]]
 - [[Automatic tuning of PID controllers]]
 
 
