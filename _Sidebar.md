@@ -19,9 +19,9 @@
 
 **Software**
 
-- [[Type I control loops (Automatic/Direct) tuning]]
-- [[Type II control loops (Automatic/Direct) tuning]]
-- [[Type III control loops (Automatic/Direct) tuning]]
+- [[Type I control loops Automatic/Direct tuning]]
+- [[Type II control loops Automatic/Direct tuning]]
+- [[Type III control loops Automatic/Direct tuning]]
 
 **Design**
 
